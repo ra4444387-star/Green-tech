@@ -62,6 +62,12 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // Custom colors from prompt
+        "neon-green": "var(--neon-green)",
+        "electric-blue": "var(--electric-blue)",
+        "metallic-gray": "var(--metallic-gray)",
+        "soft-black": "var(--soft-black)",
+        "light-blue": "var(--light-blue)",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -85,10 +91,29 @@ export default {
             height: "0",
           },
         },
+        "fade-in": {
+          "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
+        },
+        "slide-up": {
+          "0%": { opacity: "0", transform: "translateY(20px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
+        "neon-glow": {
+          "0%, 100%": {
+            "box-shadow": "0 0 5px var(--neon-green), 0 0 10px var(--neon-green), 0 0 15px var(--neon-green)",
+          },
+          "50%": {
+            "box-shadow": "0 0 10px var(--neon-green), 0 0 20px var(--neon-green), 0 0 30px var(--neon-green)",
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "fade-in": "fade-in 1s ease-out forwards",
+        "slide-up": "slide-up 0.8s ease-out forwards",
+        "neon-glow": "neon-glow 1.5s ease-in-out infinite alternate",
       },
     },
   },

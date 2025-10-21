@@ -49,6 +49,14 @@
     --sidebar-border: 220 13% 91%;
 
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Custom colors from prompt */
+    --neon-green: #00C853;
+    --electric-blue: #0078FF;
+    --metallic-gray: #E0E0E0;
+    --white: #FFFFFF;
+    --soft-black: #1E1E1E;
+    --light-blue: #E3F2FD;
   }
 
   .dark {
@@ -87,6 +95,14 @@
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Custom colors for dark mode (adjust as needed) */
+    --neon-green: #00C853; /* Can be same or slightly different for dark mode */
+    --electric-blue: #0078FF;
+    --metallic-gray: #A0A0A0; /* Slightly darker for contrast */
+    --white: #FFFFFF;
+    --soft-black: #1E1E1E;
+    --light-blue: #1A2B3C; /* Darker version for dark mode */
   }
 }
 
@@ -97,5 +113,22 @@
 
   body {
     @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif; /* Using Inter as a default clean font */
   }
 }
+
+/* Custom scroll animation classes */
+.animate-fade-in {
+  animation: fade-in 1s ease-out forwards;
+  opacity: 0; /* Start invisible */
+}
+
+.animate-slide-up {
+  animation: slide-up 0.8s ease-out forwards;
+  opacity: 0; /* Start invisible */
+  transform: translateY(20px); /* Start slightly below */
+}
+
+/* For scroll animations, you'd typically use an Intersection Observer.
+   For this example, I'll apply them directly, but in a real app,
+   you'd trigger these classes when the element enters the viewport. */
